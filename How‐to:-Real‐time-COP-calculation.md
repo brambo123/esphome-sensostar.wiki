@@ -5,7 +5,7 @@ For an accurate COP, it is necessary to determine the electricity consumption an
 ### Add modbus electricity meter
 A modbus energy meter can be added as described in the ESPHome documentation.
 For example:
-```
+```YAML
 uart:    
   - id: uart_modbus
     tx_pin: GPIO20
@@ -35,7 +35,7 @@ We'll also set some additional id values, since we'll need to call them.
 
 ### Update SensoStar and trigger updates
 Now let's also disable the SensoStar updates and trigger everything manually:
-```
+```YAML
 SensoStar_MBus:
     id: sensostar_id
     uart_id: uart_mbus
@@ -51,14 +51,16 @@ By using the interval component, both meters will be read simultaneously.
 
 ### Add COP calculation
 Now let's calculate the COP.  
-Due to the SensoStar's slow communication speed, these values ar usually received later than an electricity meter.  
-That's why we use it to trigger a COP calculation.
+Due to the SensoStar's slow communication speed, these values ​​are usually received later than from an electricity meter.  
+This allows us to use this as a trigger.  
 
-```
+
+```YAML
 sensor:
   - platform: SensoStar_MBus
-    energy:
-      name: "SensoStar Energy"
+    power:
+      name: "SensoStar Power"
+      id: sensostar_power
       on_value:
         then:
           - component.update: cop_id
