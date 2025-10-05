@@ -50,8 +50,8 @@ interval:
 By using the interval component, both meters will be read simultaneously.
 
 ### Add COP calculation
-Now let's calculate the COP.
-Due to the SensoStar's slow communication speed, these values ar usually received later than an electricity meter.
+Now let's calculate the COP.  
+Due to the SensoStar's slow communication speed, these values ar usually received later than an electricity meter.  
 That's why we use it to trigger a COP calculation.
 
 ```
