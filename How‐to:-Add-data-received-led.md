@@ -1,6 +1,6 @@
 ### Intro
-Some forks of this repo have added LED control within the component.  
-However, this can also be done directly from this original repo.
+Some people like LEDs, some don't.
+Here's some sample code to make an LED blink when receiving data.
 
 ### Code
 ```
