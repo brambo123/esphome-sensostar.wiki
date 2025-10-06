@@ -1,5 +1,5 @@
 ### Intro
-Some people like LEDs, some don't.
+Some people like LEDs, some don't.  
 Here's some sample code to make an LED blink when receiving data.
 
 ### Code
